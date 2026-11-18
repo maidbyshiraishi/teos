@@ -37,7 +37,7 @@ public partial class HomingFunction(Node2D controlTarget, float lerpAngle)
         {
             RandomNumberGenerator random = new();
             int no = random.RandiRange(0, 1);
-            return no == 0 ? Player.GetPlayer(ControlTarget) : GetEnemy();
+            return no == 0 ? Player.GetPlayer() : GetEnemy();
         }
         else if (searchEnemy)
         {
@@ -45,7 +45,7 @@ public partial class HomingFunction(Node2D controlTarget, float lerpAngle)
         }
         else if (searchPlayer)
         {
-            return Player.GetPlayer(ControlTarget);
+            return Player.GetPlayer();
         }
 
         return null;

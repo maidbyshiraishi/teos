@@ -64,14 +64,7 @@ public partial class Player : Fighter, ICharacterManager
                 CalcPosition(delta);
                 break;
 
-            case "damaged":
-
-                CalcVelocity(delta, input);
-                CalcPosition(delta);
-                WeaponRotate(delta);
-                break;
-
-            case "idle":
+            case "idle" or "damaged":
 
                 CalcVelocity(delta, input);
                 CalcPosition(delta);
@@ -313,7 +306,7 @@ public partial class Player : Fighter, ICharacterManager
         _autoScrollPathFollow?.SetSpeed(autoScrollSpeed);
     }
 
-    public static Player GetPlayer(Node root) => SystemHub.GetDialogLayer().GetCurrentGameStageRoot().GetNode<Player>("%Player");
+    public static Player GetPlayer() => SystemHub.GetDialogLayer().GetCurrentGameStageRoot().GetNode<Player>("%Player");
 
     #region IGameNodeインタフェース
     public override void InitializeNode()

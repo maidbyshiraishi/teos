@@ -21,6 +21,6 @@ public partial class VictoryPlayerCommand : CommandRoot
             return;
         }
 
-        Player.GetPlayer(this).SetStageVictory(GameEnded);
+        Player.GetPlayer().SetStageVictory(GameEnded);
     }
 }

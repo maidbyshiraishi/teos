@@ -65,7 +65,7 @@ public partial class EnemySpearShell1 : EnemyRoot
 
     public void FindTarget()
     {
-        if (Player.GetPlayer(this) is Player player)
+        if (Player.GetPlayer() is Player player)
         {
             _homing.SetTarget(player.GlobalPosition);
             _homing.StartHoming();

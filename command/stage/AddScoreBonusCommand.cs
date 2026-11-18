@@ -26,7 +26,7 @@ public partial class AddScoreBonusCommand : ShowHudMessageCommand
 
         PlayerData playerData = SystemHub.GetGameDataManager().GetPlayerData();
         int remain = playerData.Remain;
-        Player.GetPlayer(this).AddScore(remain * ScoreRate);
+        Player.GetPlayer().AddScore(remain * ScoreRate);
         Text1 = "ステージクリアボーナス";
         Text2 = $"残機 {remain} × {ScoreRate}";
         Text3 = $"{remain * ScoreRate}";

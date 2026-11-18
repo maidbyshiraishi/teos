@@ -179,7 +179,7 @@ public partial class EnemyRoot : Fighter, ICharacterManager, ISweep, IPathFollow
     public override void InitializeNode()
     {
         base.InitializeNode();
-        m_Player = Player.GetPlayer(this);
+        m_Player = Player.GetPlayer();
     }
     #endregion
 

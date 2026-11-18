@@ -21,6 +21,6 @@ public partial class AddRemainCommand : CommandRoot
             return;
         }
 
-        Player.GetPlayer(this).AddRemain(Value);
+        Player.GetPlayer().AddRemain(Value);
     }
 }

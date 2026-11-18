@@ -15,6 +15,6 @@ public partial class ResetPlayerLifeCommand : CommandRoot
             return;
         }
 
-        Player.GetPlayer(this).ResetLife();
+        Player.GetPlayer().ResetLife();
     }
 }

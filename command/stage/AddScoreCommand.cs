@@ -21,6 +21,6 @@ public partial class AddScoreCommand : CommandRoot
             return;
         }
 
-        Player.GetPlayer(this).AddScore(Score);
+        Player.GetPlayer().AddScore(Score);
     }
 }
